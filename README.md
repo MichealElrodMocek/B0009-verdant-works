@@ -1,12 +1,32 @@
-# B0009 · Verdant Works
+# B0009 Verdant Works
 
-A cozy colony-builder game drawn like an old naturalist's botanical plate. Clear forest, farm,
-lay roads and rail, and chain fireboxes, boilers, steam turbines, piston engines and generators
-to light your cottages. It plays like a small city builder crossed with a factory game.
+A colony-building game that runs in the browser. Plain JavaScript and Canvas 2D in a single HTML file, with no build step or libraries.
 
-## Play
+## Running
 
-Open `index.html` in a web browser. The whole game is in that one file.
+Open `index.html` in a browser. The game saves to local storage.
+
+## Simulation
+
+- 30 x 30 isometric tile map, generated from a seed
+- Goods: wood, coal, biomass, food, stone
+- Steam: fireboxes, boilers, turbines
+- Power: generators, piston engines, motors, poles and wires
+- Protection: breakers, ring bus and double-bus substations, random faults, auto-reclose, and a single-line diagram of the grid
+- Rail: track, switches, bridges, stations and depots, with passenger and freight lines on timetables
+
+## Controls
+
+| Input | Action |
+|---|---|
+| Drag, WASD, arrow keys | Pan |
+| Scroll | Zoom |
+| R | Rotate |
+| F | Flip switch direction |
+| C | Place new buildings closed or open |
+| X | Demolish |
+| Space | Pause |
+| Esc | Cancel |
 
 ## License
 
