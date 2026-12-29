@@ -1,0 +1,41 @@
+# Store files byte for byte; no line-ending conversion.
+* -text
+
+# 3D models and meshes
+*.[sS][kK][pP] filter=lfs diff=lfs merge=lfs -text
+*.[sS][kK][bB] filter=lfs diff=lfs merge=lfs -text
+*.[sS][tT][lL] filter=lfs diff=lfs merge=lfs -text
+*.[oO][bB][jJ] filter=lfs diff=lfs merge=lfs -text
+*.[bB][lL][eE][nN][dD] filter=lfs diff=lfs merge=lfs -text
+*.3[dD][sS] filter=lfs diff=lfs merge=lfs -text
+*.[xX]3[dD] filter=lfs diff=lfs merge=lfs -text
+
+# CAM projects, laser projects and posted G-code
+*.[cC]2[dD] filter=lfs diff=lfs merge=lfs -text
+*.[xX][cC][sS] filter=lfs diff=lfs merge=lfs -text
+*.[tT][aA][pP] filter=lfs diff=lfs merge=lfs -text
+*.[nN][cC] filter=lfs diff=lfs merge=lfs -text
+
+# Images
+*.[xX][cC][fF] filter=lfs diff=lfs merge=lfs -text
+*.[jJ][pP][gG] filter=lfs diff=lfs merge=lfs -text
+*.[jJ][pP][eE][gG] filter=lfs diff=lfs merge=lfs -text
+*.[pP][nN][gG] filter=lfs diff=lfs merge=lfs -text
+*.[gG][iI][fF] filter=lfs diff=lfs merge=lfs -text
+*.[wW][eE][bB][pP] filter=lfs diff=lfs merge=lfs -text
+
+# Audio
+*.[wW][aA][vV] filter=lfs diff=lfs merge=lfs -text
+*.[fF][lL][aA][cC] filter=lfs diff=lfs merge=lfs -text
+*.[mM]4[aA] filter=lfs diff=lfs merge=lfs -text
+*.[mM][pP]3 filter=lfs diff=lfs merge=lfs -text
+*.[aA][iI][fF] filter=lfs diff=lfs merge=lfs -text
+*.[aA][iI][fF][fF] filter=lfs diff=lfs merge=lfs -text
+
+# Documents and binary project files
+*.[pP][dD][fF] filter=lfs diff=lfs merge=lfs -text
+*.[dD][oO][cC][xX] filter=lfs diff=lfs merge=lfs -text
+*.[dD][oO][cC] filter=lfs diff=lfs merge=lfs -text
+*.[xX][lL][sS][xX] filter=lfs diff=lfs merge=lfs -text
+*.[pP][pP][tT][xX] filter=lfs diff=lfs merge=lfs -text
+*.[mM][lL][aA][pP][pP] filter=lfs diff=lfs merge=lfs -text
